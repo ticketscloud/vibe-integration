@@ -87,9 +87,9 @@ _Примеры сообщений в формате JSON приведены в 
 
 ### Stage/Dev
 
-- **Bootstrap servers**: `rc1a-faass3ffar5s5q6o.mdb.yandexcloud.net:9091`
-- **Security protocol**: `SASL_SSL`
+- **Bootstrap servers**: `stage.vibeapp.ru:9092`
+- **Security protocol**: `SASL_PLAINTEXT`
 - **SASL mechanism**: `SCRAM-SHA-512`
-- **SSL CA certificate**: `https://storage.yandexcloud.net/cloud-certs/CA.pem`
+- **SSL CA certificate**: нет
 - **SASL Username**: предоставляется по запросу
 - **SASL Password**: предоставляется по запросу
