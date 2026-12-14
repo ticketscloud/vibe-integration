@@ -87,7 +87,7 @@ _Примеры сообщений в формате JSON приведены в 
 
 ### Stage/Dev
 
-- **Bootstrap servers**: `stage.vibeapp.ru:9092`
+- **Bootstrap servers**: `stage.vibeapp.ru:19092`
 - **Security protocol**: `SASL_PLAINTEXT`
 - **SASL mechanism**: `SCRAM-SHA-512`
 - **SSL CA certificate**: нет
